@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/CarBook.Application/CarBook.Application.csproj" Id="fdb42011-6daf-4f31-9d00-0606cf47170f" />
+    <Project Path="Core/CarBook.Domain/CarBook.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/CarBook.Persistence/CarBook.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/CarBook.WebApi/CarBook.WebApi.csproj" Id="d6487282-b6b9-42bb-8d30-53f1ff6d50ba" />
+  </Folder>
+</Solution>
