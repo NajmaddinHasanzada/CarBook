@@ -43,19 +43,19 @@ namespace CarBook.WebApi.Controllers
         public async Task<IActionResult> CreateBanner([FromBody] CreateBannerCommand command)
         {
             await _createBannerCommandHandler.Handle(command);
-            return Ok("New Banner has been added succesfully");
+            return Ok("New Banner has been added successfully");
         }
         [HttpDelete]
         public async Task<IActionResult> RemoveBanner([FromQuery] int id)
         {
             await _removeBannerCommandHandler.Handle(new RemoveBannerCommand(id));
-            return Ok("Banner has been removed succesfully");
+            return Ok("Banner has been removed successfully");
         }
         [HttpPut]
         public async Task<IActionResult> UpdateBanner([FromBody] UpdateBannerCommand command)
         {
             await _updateBannerCommandHandler.Handle(command);
-            return Ok("Banner has been updated succesfully");
+            return Ok("Banner has been updated successfully");
         }
     }
 }
